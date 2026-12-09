@@ -601,7 +601,7 @@ def build_home(site: dict, posts: list[dict]) -> None:
             "영어를 원리로 이해하는 법, AI로 일을 줄이는 법, 검증의 과정을 기록합니다."
         ),
         "panel_items": panel_items,
-        "panel_foot": "주 2회, 길게 쓰지 않습니다.",
+        "panel_foot": "읽고 바로 쓸 수 있게 씁니다.",
         "featured": featured_html,
         "filters": "\n        ".join(chips),
         "cards": cards,
