@@ -1,0 +1,55 @@
+{
+  "name": "두 언어의 기록",
+  "name_en": "Two Languages Log",
+  "name_ko": "두 언어의 기록",
+  "tagline": "영어와 AI, 그리고 창업의 기록",
+  "description": "성인 영어회화를 가르치고 전주에서 언어교환 커뮤니티를 준비하는 이윤민의 블로그. 영어를 원리로 이해하는 법, AI로 일을 줄이는 법, 창업을 검증하는 과정을 두 언어로 기록합니다.",
+  "keywords": ["두 언어의 기록", "영어회화", "성인영어", "AI 활용", "노션 자동화", "언어교환", "전주 창업", "예비창업"],
+  "base_url": "https://iyoonmin1785-svg.github.io/",
+  "locale": "ko_KR",
+  "lang": "ko",
+  "founded": "2026",
+  "author": {
+    "name": "이윤민",
+    "handle": "@leeyunmin17",
+    "job": "성인 영어회화 강사 · 언어교환 커뮤니티 준비 중",
+    "bio": "전주에서 성인 영어회화를 가르치고, 한국인과 외국인이 함께하는 언어교환 커뮤니티를 준비합니다. 유튜브 '민이스커트'를 운영하고, 배운 것을 글로 남깁니다."
+  },
+  "contact_email": "",
+  "social": {
+    "youtube": "",
+    "instagram": "",
+    "github": ""
+  },
+  "newsletter": {
+    "title": "다음 모임 소식, 가장 먼저 받기",
+    "body": "전주 언어교환 모임과 새 수업 일정은 글이 올라오기 전에 먼저 알려드립니다. 스팸은 보내지 않고, 언제든 그만 받으실 수 있어요.",
+    "button": "소식 받아보기"
+  },
+  "categories": [
+    {
+      "key": "english",
+      "slug": "english",
+      "label": "English",
+      "label_ko": "영어",
+      "desc": "문법 용어보다 원리. 성인 영어회화를 '말이 나오는 순서'로 다시 정리합니다.",
+      "color": "#B85C38"
+    },
+    {
+      "key": "ai-tech",
+      "slug": "ai-tech",
+      "label": "AI & Tech",
+      "label_ko": "AI와 테크",
+      "desc": "AI 도구로 반복 업무를 줄이고, 남는 시간을 수업과 창업에 쓰는 방법을 기록합니다.",
+      "color": "#1E6B58"
+    },
+    {
+      "key": "startup-log",
+      "slug": "startup-log",
+      "label": "Startup Log",
+      "label_ko": "창업 기록",
+      "desc": "전주에서 언어교환 커뮤니티를 검증하는 과정과 지원사업·정책을 정리합니다.",
+      "color": "#3A5A8C"
+    }
+  ]
+}

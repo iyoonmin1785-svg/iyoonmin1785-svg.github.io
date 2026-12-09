@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>두 언어의 기록</title>
+    <link>https://iyoonmin1785-svg.github.io/</link>
+    <description>성인 영어회화를 가르치고 전주에서 언어교환 커뮤니티를 준비하는 이윤민의 블로그. 영어를 원리로 이해하는 법, AI로 일을 줄이는 법, 창업을 검증하는 과정을 두 언어로 기록합니다.</description>
+    <language>ko</language>
+    <lastBuildDate>Wed, 09 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://iyoonmin1785-svg.github.io/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>전주에서 언어교환 커뮤니티를 시작합니다 — 첫 30일 계획</title>
+      <link>https://iyoonmin1785-svg.github.io/posts/jeonju-language-exchange-30-days.html</link>
+      <guid isPermaLink="true">https://iyoonmin1785-svg.github.io/posts/jeonju-language-exchange-30-days.html</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>무료 모임 2회, 19,000원 유료 실습, 학생이 진행하는 쿠킹 클래스까지. 전주에서 한국인과 외국인이 함께하는 언어교환 커뮤니티를 검증하는 첫 30일의 순서와 완료 기준, 예상 비용을 정리했습니다. 아직 진행 중인 기록입니다.</description>
+      <category>startup-log</category>
+    </item>
+    <item>
+      <title>영어가 안 늘어나는 진짜 이유: 단어장이 아니라 &#x27;의미 단위&#x27;</title>
+      <link>https://iyoonmin1785-svg.github.io/posts/english-meaning-chunks.html</link>
+      <guid isPermaLink="true">https://iyoonmin1785-svg.github.io/posts/english-meaning-chunks.html</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <description>단어를 3,000개 외워도 말이 안 나오는 데는 이유가 있습니다. 영어는 단어가 아니라 &#x27;의미 단위&#x27;로 조립되는 언어이고, 그 순서를 익히면 문장이 훨씬 빨리 나옵니다. 수업에서 실제로 쓰는 3단계 연습법을 정리했습니다.</description>
+      <category>english</category>
+    </item>
+    <item>
+      <title>매일 아침 8시, 내 하루를 정리해 주는 AI 브리핑</title>
+      <link>https://iyoonmin1785-svg.github.io/posts/ai-morning-briefing.html</link>
+      <guid isPermaLink="true">https://iyoonmin1785-svg.github.io/posts/ai-morning-briefing.html</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+      <description>정보를 많이 봐도 하루가 안 잡히는 이유는 양이 아니라 순서입니다. 아침 8시에 오늘의 방향, 8시 10분에 관심 소식, 8시 20분에 동네 소식을 받는 3단 구성과 30분 세팅법, 그리고 자동화하면서 실수한 세 가지를 정리했습니다.</description>
+      <category>ai-tech</category>
+    </item>
+  </channel>
+</rss>

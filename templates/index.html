@@ -1,0 +1,46 @@
+<section class="hero">
+  <div class="hero-inner">
+    <div class="hero-copy">
+      <p class="eyebrow">English · AI · Startup</p>
+      <h1 class="hero-title">{{hero_title}}</h1>
+      <p class="hero-lede">{{hero_lede}}</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#posts">글 둘러보기</a>
+        <a class="btn btn-ghost" href="about.html">소개 보기</a>
+      </div>
+    </div>
+    <aside class="hero-panel" aria-label="카테고리">
+      <p class="panel-label">다루는 것</p>
+      <ul class="panel-list">
+        {{panel_items}}
+      </ul>
+      <p class="panel-foot">{{panel_foot}}</p>
+    </aside>
+  </div>
+</section>
+
+<section class="featured-wrap">
+  <div class="section-head">
+    <h2>이번 주 읽을 글</h2>
+  </div>
+  <div class="featured-inner">
+    {{featured}}
+  </div>
+</section>
+
+<section class="posts" id="posts">
+  <div class="section-head section-head--filter">
+    <h2>모든 글</h2>
+    <div class="filters" role="group" aria-label="카테고리 필터">
+      {{filters}}
+    </div>
+  </div>
+  <div class="post-grid" id="post-grid">
+    {{cards}}
+  </div>
+  <p class="empty-note" id="empty-note" hidden>이 카테고리에는 아직 글이 없습니다. 곧 올라갑니다.</p>
+</section>
+
+<section class="cta-wrap">
+  {{cta}}
+</section>

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://iyoonmin1785-svg.github.io/sitemap.xml
