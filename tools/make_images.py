@@ -191,16 +191,25 @@ def og_default() -> Image.Image:
     return img
 
 
-def apple_icon() -> Image.Image:
-    size = 180
+def mark(size: int) -> Image.Image:
+    """둥근 사각형 위에 겹친 두 원 — '두 언어'를 상징하는 아이콘."""
     img = Image.new("RGB", (size, size), INK)
     draw = ImageDraw.Draw(img)
-    draw.rounded_rectangle([10, 10, size - 10, size - 10], radius=38, outline="#3A3F3B", width=2)
-    glyph = font(SANS, 92)
-    text = "두"
-    width = glyph.getlength(text)
-    draw.text(((size - width) / 2, 34), text, font=glyph, fill="#F5F0E6")
+    pad = size * 0.06
+    draw.rounded_rectangle(
+        [pad, pad, size - pad, size - pad], radius=size * 0.21, outline="#3A3F3B", width=max(1, size // 90)
+    )
+    r = size * 0.205
+    cy = size / 2
+    draw.ellipse([size * 0.5 - r * 1.32 - r, cy - r, size * 0.5 - r * 0.32 + r, cy + r],
+                 outline="#F5F0E6", width=max(2, size // 22))
+    draw.ellipse([size * 0.5 + r * 0.32 - r, cy - r, size * 0.5 + r * 1.32 + r, cy + r],
+                 outline="#7AD6B6", width=max(2, size // 22))
     return img
+
+
+def apple_icon() -> Image.Image:
+    return mark(180)
 
 
 FAVICON = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="두 언어의 기록">
@@ -226,7 +235,11 @@ def main() -> None:
         print(f"  {path.relative_to(BASE)}  ({path.stat().st_size // 1024} KB)")
 
     (OUT / "favicon.svg").write_text(FAVICON, encoding="utf-8")
-    print(f"  assets/img/favicon.svg")
+    print("  assets/img/favicon.svg")
+
+    ico = mark(64)
+    ico.save(BASE / "favicon.ico", sizes=[(16, 16), (32, 32), (48, 48), (64, 64)])
+    print("  favicon.ico")
 
 
 if __name__ == "__main__":

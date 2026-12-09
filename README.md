@@ -3,7 +3,7 @@
 영어 수업·AI 활용·창업 기록을 담는 정적 블로그입니다. 서버 없이 GitHub Pages에 올릴 수 있고,
 글은 마크다운으로 쓴 뒤 `build.py` 한 번으로 HTML이 만들어집니다.
 
-- 배포 주소: `https://iyoonmin1785-svg.github.io/`
+- 배포 주소: `https://iyoonmin1785-svg.github.io/` (2026-12-09 배포 완료)
 - 저장소: `iyoonmin1785-svg/iyoonmin1785-svg.github.io` (사용자 사이트 저장소 — 저장소 이름이 곧 주소가 됩니다)
 
 ## 폴더 구조

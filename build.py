@@ -485,6 +485,7 @@ def head_html(
 <meta name="theme-color" content="#F7F4ED" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0F1211" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="{rel}assets/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="{rel}favicon.ico" sizes="32x32">
 <link rel="apple-touch-icon" href="{rel}assets/img/apple-touch-icon.png">
 <link rel="alternate" type="application/rss+xml" title="{esc(site['name'])} RSS" href="{rel}rss.xml">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
