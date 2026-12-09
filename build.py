@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Yunmin's Lab — 정적 블로그 빌더
+두 언어의 기록 — 정적 블로그 빌더
 =================================
 
 content/posts/*.md   → posts/<slug>.html, index.html, 카테고리 페이지, sitemap, rss
@@ -624,7 +624,6 @@ def build_home(site: dict, posts: list[dict]) -> None:
             "@context": "https://schema.org",
             "@type": "Person",
             "name": site["author"]["name"],
-            "alternateName": site["author"]["handle"],
             "description": site["author"]["bio"],
             "jobTitle": site["author"]["job"],
             "url": canonical,
